@@ -26,7 +26,7 @@ form h2 {
 .form-control .btn {
   cursor: pointer;
   color: #fff;
-  background: red;
+  background: green;
   border: transparent;
   border-radius: 0;
   border-top-right-radius: 0.25rem;
